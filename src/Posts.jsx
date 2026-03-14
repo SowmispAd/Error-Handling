@@ -104,7 +104,7 @@ function Posts() {
             {post.title}
 
             <button onClick={() => deletePost(post.id)}>
-              Delete
+              Delete completely
             </button>
 
           </li>
